@@ -1,7 +1,7 @@
 {
   "name": "eslint-e2e-pnpm",
   "private": true,
-  "packageManager": "pnpm@12.6.0",
+  "packageManager": "pnpm@12.30.1",
   "devDependencies": {
     "eslint": "9.39.4"
   }
